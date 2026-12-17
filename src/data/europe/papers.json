@@ -1,0 +1,660 @@
+{
+  "AllentoftNature2015": {
+    "doi": "10.1038/nature14507",
+    "author": "Morten E. Allentoft",
+    "title": "Population genomics of Bronze Age Eurasia",
+    "year": 2015,
+    "journal": "Nature"
+  },
+  "AllentoftNature2024": {
+    "doi": "10.1038/s41586-023-06865-0",
+    "author": "Morten E. Allentoft",
+    "title": "Population genomics of post-glacial western Eurasia",
+    "year": 2024,
+    "journal": "Nature"
+  },
+  "AmorimNatureCommunications2018": {
+    "doi": "10.1038/s41467-018-06024-4",
+    "author": "Carlos Eduardo G. Amorim",
+    "title": "Understanding 6th-century barbarian social organization and migration through paleogenomics",
+    "year": 2018,
+    "journal": "Nature Communications"
+  },
+  "AneliPaganiMolBioEvol2022": {
+    "doi": "10.1093/molbev/msac014",
+    "author": "Serena Aneli",
+    "title": "The Genetic Origin of Daunians and the Pan-Mediterranean Southern Italian Iron Age Context",
+    "year": 2022,
+    "journal": "Molecular Biology and Evolution"
+  },
+  "AntonioGaoMootsScience2019": {
+    "doi": "10.1126/science.aay6826",
+    "author": "Margaret L. Antonio",
+    "title": "Ancient Rome: A genetic crossroads of Europe and the Mediterranean",
+    "year": 2019,
+    "journal": "Science"
+  },
+  "AntonioeLife2024": {
+    "doi": "10.7554/elife.79714",
+    "author": "Margaret L Antonio",
+    "title": "Stable population structure in Europe since the Iron Age, despite high mobility",
+    "year": 2024,
+    "journal": "eLife"
+  },
+  "ArmitAntiquity2023": {
+    "doi": "10.15184/aqy.2023.2",
+    "author": "Ian Armit",
+    "title": "Kinship practices in Early Iron Age South-east Europe: genetic and isotopic analysis of burials from the Dolge njive barrow cemetery, Dolenjska, Slovenia",
+    "year": 2023,
+    "journal": "Antiquity"
+  },
+  "BagnascoStoddartSciReps2024": {
+    "doi": "10.1038/s41598-024-61052-z",
+    "author": "G. Bagnasco",
+    "title": "Bioarchaeology aids the cultural understanding of six characters in search of their agency (Tarquinia, ninth–seventh century BC, central Italy)",
+    "year": 2024,
+    "journal": "Scientific Reports"
+  },
+  "BortoliniBenazziCurBio2021": {
+    "doi": "10.1016/j.cub.2021.03.078",
+    "author": "Eugenio Bortolini",
+    "title": "Early Alpine occupation backdates westward human migration in Late Glacial Europe",
+    "year": 2021,
+    "journal": "Current Biology"
+  },
+  "BraceCurrBio2022": {
+    "doi": "10.1016/j.cub.2022.08.036",
+    "author": "Selina Brace",
+    "title": "Genomes from a medieval mass burial show Ashkenazi-associated hereditary diseases pre-date the 12th century",
+    "year": 2022,
+    "journal": "Current Biology"
+  },
+  "BraceDiekmannNatureEcologyEvolution2019": {
+    "doi": "10.1038/s41559-019-0871-9",
+    "author": "Selina Brace",
+    "title": "Ancient genomes indicate population replacement in Early Neolithic Britain",
+    "year": 2019,
+    "journal": "Nature Ecology & Evolution"
+  },
+  "BrunelPNAS2020": {
+    "doi": "10.1073/pnas.1918034117",
+    "author": "Samantha Brunel",
+    "title": "Ancient genomes from present-day France unveil 7,000 years of its demographic history",
+    "year": 2020,
+    "journal": "Proceedings of the National Academy of Sciences"
+  },
+  "CassidyNature2020": {
+    "doi": "10.1038/s41586-020-2378-6",
+    "author": "Lara M. Cassidy",
+    "title": "A dynastic elite in monumental Neolithic society",
+    "year": 2020,
+    "journal": "Nature"
+  },
+  "ChildebayevaHaakMolBioEvo2022": {
+    "doi": "10.1093/molbev/msac108",
+    "author": "Ainash Childebayeva",
+    "title": "Population Genetics and Signatures of Selection in Early Neolithic European Farmers",
+    "year": 2022,
+    "journal": "Molecular Biology and Evolution"
+  },
+  "ChylenshiNatureComm2023": {
+    "doi": "10.1038/s41467-023-40072-9",
+    "author": "Maciej Chyleński",
+    "title": "Patrilocality and hunter-gatherer-related ancestry of populations in East-Central Europe during the Middle Bronze Age",
+    "year": 2023,
+    "journal": "Nature Communications"
+  },
+  "CoutinhoJakobssonAJPA2020": {
+    "doi": "10.1002/ajpa.24079",
+    "author": "Alexandra Coutinho",
+    "title": "The Neolithic Pitted Ware culture foragers were culturally but not genetically influenced by the Battle Axe culture herders",
+    "year": 2020,
+    "journal": "American Journal of Physical Anthropology"
+  },
+  "DeAngelisRickardsGenes2022": {
+    "doi": "10.3390/genes13010136",
+    "author": "Flavio De Angelis",
+    "title": "First Glimpse into the Genomic Characterization of People from the Imperial Roman Community of Casal Bertone (Rome, First–Third Centuries AD)",
+    "year": 2022,
+    "journal": "Genes"
+  },
+  "DuliasPNAS2022": {
+    "doi": "10.1073/pnas.2108001119",
+    "author": "Katharina Dulias",
+    "title": "Ancient DNA at the edge of the world: Continental immigration and the persistence of Neolithic male lineages in Bronze Age Orkney",
+    "year": 2022,
+    "journal": "Proceedings of the National Academy of Sciences"
+  },
+  "EgfjordAllentoftPLOS2021": {
+    "doi": "10.1371/journal.pone.0244872",
+    "author": "Anne Friis-Holm Egfjord",
+    "title": "Genomic Steppe ancestry in skeletons from the Neolithic Single Grave Culture in Denmark",
+    "year": 2021,
+    "journal": "PLOS ONE"
+  },
+  "FernandesNatureEcologyEvolution2020": {
+    "doi": "10.1038/s41559-020-1102-0",
+    "author": "Daniel M. Fernandes",
+    "title": "The spread of steppe and Iranian-related ancestry in the islands of the western Mediterranean",
+    "year": 2020,
+    "journal": "Nature Ecology & Evolution"
+  },
+  "FernandesScientificReports2018": {
+    "doi": "10.1038/s41598-018-33067-w",
+    "author": "D. M. Fernandes",
+    "title": "A genomic Neolithic time transect of hunter-farmer admixture in central Poland",
+    "year": 2018,
+    "journal": "Scientific Reports"
+  },
+  "FowlerOlaldeNature2021": {
+    "doi": "10.1038/s41586-021-04241-4",
+    "author": "Chris Fowler",
+    "title": "A high-resolution picture of kinship practices in an Early Neolithic tomb",
+    "year": 2021,
+    "journal": "Nature"
+  },
+  "FreilichPinhasiScientificReports2021": {
+    "doi": "10.1038/s41598-021-94932-9",
+    "author": "Suzanne Freilich",
+    "title": "Reconstructing genetic histories and social organisation in Neolithic and Bronze Age Croatia",
+    "year": 2021,
+    "journal": "Scientific Reports"
+  },
+  "FuNature2016": {
+    "doi": "10.1038/nature17993",
+    "author": "Qiaomei Fu",
+    "title": "The genetic history of Ice Age Europe",
+    "year": 2016,
+    "journal": "Nature"
+  },
+  "GambaNatureCommunications2014": {
+    "doi": "10.1038/ncomms6257",
+    "author": "Cristina Gamba",
+    "title": "Genome flux and stasis in a five millennium transect of European prehistory",
+    "year": 2014,
+    "journal": "Nature Communications"
+  },
+  "GelabertNatHumBeh2025": {
+    "doi": "10.1038/s41562-024-02034-z",
+    "author": "Pere Gelabert",
+    "title": "Social and genetic diversity in first farmers of central Europe",
+    "year": 2025,
+    "journal": "Nature Human Behaviour"
+  },
+  "GnecchiRusconeCell2022": {
+    "doi": "10.1016/j.cell.2022.03.007",
+    "author": "Guido Alberto Gnecchi-Ruscone",
+    "title": "Ancient genomes reveal origin and rapid trans-Eurasian migration of 7th century Avar elites",
+    "year": 2022,
+    "journal": "Cell"
+  },
+  "GnecchiRusconeNature2024": {
+    "doi": "10.1038/s41586-024-07312-4",
+    "author": "Guido Alberto Gnecchi-Ruscone",
+    "title": "Network of large pedigrees reveals social practices of Avar communities",
+    "year": 2024,
+    "journal": "Nature"
+  },
+  "GonzalesFortesProcRoyalSocB2019": {
+    "doi": "10.1098/rspb.2018.2288",
+    "author": "G. González-Fortes",
+    "title": "A western route of prehistoric human migration from Africa into the Iberian Peninsula",
+    "year": 2019,
+    "journal": "Proceedings of the Royal Society B: Biological Sciences"
+  },
+  "GretzingerNature2022": {
+    "doi": "10.1038/s41586-022-05247-2",
+    "author": "Joscha Gretzinger",
+    "title": "The Anglo-Saxon migration and the formation of the early English gene pool",
+    "year": 2022,
+    "journal": "Nature"
+  },
+  "GretzingerNature2024": {
+    "doi": "10.1038/s41562-024-01888-7",
+    "author": "Joscha Gretzinger",
+    "title": "Evidence for dynastic succession among early Celtic elites in Central Europe",
+    "year": 2024,
+    "journal": "Nature Human Behaviour"
+  },
+  "GuntherPLoSBiology2018": {
+    "doi": "10.1371/journal.pbio.2003703",
+    "author": "Torsten Günther",
+    "title": "Population genomics of Mesolithic Scandinavia: Investigating early postglacial migration routes and high-latitude adaptation",
+    "year": 2018,
+    "journal": "PLOS Biology"
+  },
+  "HofmanovaPNAS2016": {
+    "doi": "10.1073/pnas.1523951113",
+    "author": "Zuzana Hofmanová",
+    "title": "Early farmers from across Europe directly descended from Neolithic Aegeans",
+    "year": 2016,
+    "journal": "Proceedings of the National Academy of Sciences"
+  },
+  "ImmelCommBiol2021": {
+    "doi": "10.1038/s42003-020-01627-4",
+    "author": "Alexander Immel",
+    "title": "Genome-wide study of a Neolithic Wartberg grave community reveals distinct HLA variation and hunter-gatherer ancestry",
+    "year": 2021,
+    "journal": "Communications Biology"
+  },
+  "ImmelNature2020": {
+    "doi": "10.1038/s41598-020-61190-0",
+    "author": "Alexander Immel",
+    "title": "Gene-flow from steppe individuals into Cucuteni-Trypillia associated populations indicates long-standing contacts and gradual admixture",
+    "year": 2020,
+    "journal": "Scientific Reports"
+  },
+  "JarveCurrentBiology2019": {
+    "doi": "10.1016/j.cub.2019.06.019",
+    "author": "Mari Järve",
+    "title": "Shifts in the Genetic Landscape of the Western Eurasian Steppe Associated with the Beginning and End of the Scythian Dominance",
+    "year": 2019,
+    "journal": "Current Biology"
+  },
+  "JensenSchroederNatureCommunications2019": {
+    "doi": "10.1038/s41467-019-13549-9",
+    "author": "Theis Z. T. Jensen",
+    "title": "A 5700 year-old human genome and oral microbiome from chewed birch pitch",
+    "year": 2019,
+    "journal": "Nature Communications"
+  },
+  "JonesNatureCommunications2015": {
+    "doi": "10.1038/ncomms9912",
+    "author": "Eppie R. Jones",
+    "title": "Upper Palaeolithic genomes reveal deep roots of modern Eurasians",
+    "year": 2015,
+    "journal": "Nature Communications"
+  },
+  "KoptekinCurrentBiology2023": {
+    "doi": "10.1016/j.cub.2022.11.034",
+    "author": "Dilek Koptekin",
+    "title": "Spatial and temporal heterogeneity in human mobility patterns in Holocene Southwest Asia and the East Mediterranean",
+    "year": 2023,
+    "journal": "Current Biology"
+  },
+  "LazaridisAlpaslanRoodenbergScience2022": {
+    "doi": "10.1126/science.abm4247",
+    "author": "Iosif Lazaridis",
+    "title": "The genetic history of the Southern Arc: A bridge between West Asia and Europe",
+    "year": 2022,
+    "journal": "Science"
+  },
+  "LazaridisNature2014": {
+    "doi": "10.1038/nature13673",
+    "author": "Iosif Lazaridis",
+    "title": "Ancient human genomes suggest three ancestral populations for present-day Europeans",
+    "year": 2014,
+    "journal": "Nature"
+  },
+  "LazaridisNature2017": {
+    "doi": "10.1038/nature23310",
+    "author": "Iosif Lazaridis",
+    "title": "Genetic origins of the Minoans and Mycenaeans",
+    "year": 2017,
+    "journal": "Nature"
+  },
+  "LinderholmNatureScientificReports2020": {
+    "doi": "10.1038/s41598-020-63138-w",
+    "author": "Anna Linderholm",
+    "title": "Corded Ware cultural complexity uncovered using genomic and isotopic analysis from south-eastern Poland",
+    "year": 2020,
+    "journal": "Scientific Reports"
+  },
+  "LipsonNature2017": {
+    "doi": "10.1038/nature24476",
+    "author": "Mark Lipson",
+    "title": "Parallel palaeogenomic transects reveal complex genetic history of early European farmers",
+    "year": 2017,
+    "journal": "Nature"
+  },
+  "MalmstromProcBiolSci2019": {
+    "doi": "10.1098/rspb.2019.1528",
+    "author": "Helena Malmström",
+    "title": "The genomic ancestry of the Scandinavian Battle Axe Culture people and their relation to the broader Corded Ware horizon",
+    "year": 2019,
+    "journal": "Proceedings of the Royal Society B: Biological Sciences"
+  },
+  "MarchiExcoffierCell2022": {
+    "doi": "10.1016/j.cell.2022.04.008",
+    "author": "Nina Marchi",
+    "title": "The genomic origins of the world’s first farmers",
+    "year": 2022,
+    "journal": "Cell"
+  },
+  "MarcusNatureCommunications2020": {
+    "doi": "10.1038/s41467-020-14523-6",
+    "author": "Joseph H. Marcus",
+    "title": "Genetic history from the Middle Neolithic to present on the Mediterranean island of Sardinia",
+    "year": 2020,
+    "journal": "Nature Communications"
+  },
+  "MargaryanNature2020": {
+    "doi": "10.1038/s41586-020-2688-8",
+    "author": "Ashot Margaryan",
+    "title": "Population genomics of the Viking world",
+    "year": 2020,
+    "journal": "Nature"
+  },
+  "MarotiTorokCurrBio2022": {
+    "doi": "10.1016/j.cub.2022.04.093",
+    "author": "Zoltán Maróti",
+    "title": "The genetic origin of Huns, Avars, and conquering Hungarians",
+    "year": 2022,
+    "journal": "Current Biology"
+  },
+  "MartinianoNatureCommunications2016": {
+    "doi": "10.1038/ncomms10326",
+    "author": "Rui Martiniano",
+    "title": "Genomic signals of migration and continuity in Britain before the Anglo-Saxons",
+    "year": 2016,
+    "journal": "Nature Communications"
+  },
+  "MartinianoPLoSGenetics2017": {
+    "doi": "10.1371/journal.pgen.1006852",
+    "author": "Rui Martiniano",
+    "title": "The population genomics of archaeological transition in west Iberia: Investigation of ancient substructure using imputation and haplotype-based methods",
+    "year": 2017,
+    "journal": "PLOS Genetics"
+  },
+  "MathiesonNature2015": {
+    "doi": "10.1038/nature16152",
+    "author": "Iain Mathieson",
+    "title": "Genome-wide patterns of selection in 230 ancient Eurasians",
+    "year": 2015,
+    "journal": "Nature"
+  },
+  "MathiesonNature2018": {
+    "doi": "10.1038/nature25778",
+    "author": "Iain Mathieson",
+    "title": "The genomic history of southeastern Europe",
+    "year": 2018,
+    "journal": "Nature"
+  },
+  "MittnikScience2019": {
+    "doi": "10.1126/science.aax6219",
+    "author": "Alissa Mittnik",
+    "title": "Kinship-based social inequality in Bronze Age Europe",
+    "year": 2019,
+    "journal": "Science"
+  },
+  "NarasimhanPattersonScience2019": {
+    "doi": "10.1126/science.aat7487",
+    "author": "Vagheesh M. Narasimhan",
+    "title": "The formation of human populations in South and Central Asia",
+    "year": 2019,
+    "journal": "Science"
+  },
+  "NikitinScientificReports2019": {
+    "doi": "10.1038/s41598-019-56029-2",
+    "author": "Alexey G. Nikitin",
+    "title": "Interactions between earliest Linearbandkeramik farmers and central European hunter gatherers at the dawn of European Neolithization",
+    "year": 2019,
+    "journal": "Scientific Reports"
+  },
+  "NovakPLoSOne2021": {
+    "doi": "10.1371/journal.pone.0247332",
+    "author": "Mario Novak",
+    "title": "Genome-wide analysis of nearly all the victims of a 6200 year old massacre",
+    "year": 2021,
+    "journal": "PLOS ONE"
+  },
+  "OlaldeCarrionCell2023": {
+    "doi": "10.1016/j.cell.2023.10.018",
+    "author": "Iñigo Olalde",
+    "title": "A genetic history of the Balkans from Roman frontier to Slavic migrations",
+    "year": 2023,
+    "journal": "Cell"
+  },
+  "OlaldeMBE2015": {
+    "doi": "10.1093/molbev/msv181",
+    "author": "Iñigo Olalde",
+    "title": "A Common Genetic Origin for Early Farmers from Mediterranean Cardial and Central European LBK Cultures",
+    "year": 2015,
+    "journal": "Molecular Biology and Evolution"
+  },
+  "OlaldeNature2018": {
+    "doi": "10.1038/nature25738",
+    "author": "Iñigo Olalde",
+    "title": "The Beaker phenomenon and the genomic transformation of northwest Europe",
+    "year": 2018,
+    "journal": "Nature"
+  },
+  "OlaldeScience2019": {
+    "doi": "10.1126/science.aav4040",
+    "author": "Iñigo Olalde",
+    "title": "The genomic history of the Iberian Peninsula over the past 8000 years",
+    "year": 2019,
+    "journal": "Science"
+  },
+  "OrlandoIScience2021": {
+    "doi": "10.1016/j.isci.2021.102383",
+    "author": "Andaine Seguin-Orlando",
+    "title": "No particular genomic features underpin the dramatic economic consequences of 17th century plague epidemics in Italy",
+    "year": 2021,
+    "journal": "iScience"
+  },
+  "PapacScienceAdvances2021": {
+    "doi": "10.1126/sciadv.abi6941",
+    "author": "Luka Papac",
+    "title": "Dynamic changes in genomic and social structures in third millennium BCE central Europe",
+    "year": 2021,
+    "journal": "Science Advances"
+  },
+  "PattersonNature2021": {
+    "doi": "10.1038/s41586-021-04287-4",
+    "author": "Nick Patterson",
+    "title": "Large-scale migration into Britain during the Middle to Late Bronze Age",
+    "year": 2021,
+    "journal": "Nature"
+  },
+  "PenskeHaakNature2023": {
+    "doi": "10.1038/s41586-023-06334-8",
+    "author": "Sandra Penske",
+    "title": "Early contact between late farming and pastoralist societies in southeastern Europe",
+    "year": 2023,
+    "journal": "Nature"
+  },
+  "PosthScienceAdvances2021": {
+    "doi": "10.1126/sciadv.abi7673",
+    "author": "Cosimo Posth",
+    "title": "The origin and legacy of the Etruscans through a 2000-year archeogenomic time transect",
+    "year": 2021,
+    "journal": "Science Advances"
+  },
+  "PosthYuNature2023": {
+    "doi": "10.1038/s41586-023-05726-0",
+    "author": "Cosimo Posth",
+    "title": "Palaeogenomics of Upper Palaeolithic to Neolithic European hunter-gatherers",
+    "year": 2023,
+    "journal": "Nature"
+  },
+  "ReitsemaMittnikKylePNAS2022": {
+    "doi": "10.1073/pnas.2205272119",
+    "author": "Laurie J. Reitsema",
+    "title": "The diverse genetic origins of a Classical period Greek army",
+    "year": 2022,
+    "journal": "Proceedings of the National Academy of Sciences"
+  },
+  "RivollatNature2023": {
+    "doi": "10.1038/s41586-023-06350-8",
+    "author": "Maïté Rivollat",
+    "title": "Extensive pedigrees reveal the social organization of a Neolithic community",
+    "year": 2023,
+    "journal": "Nature"
+  },
+  "RivollatScienceAdvance2020": {
+    "doi": "10.1126/sciadv.aaz5344",
+    "author": "Maïté Rivollat",
+    "title": "Ancient genome-wide DNA from France highlights the complexity of interactions between Mesolithic hunter-gatherers and Neolithic farmers",
+    "year": 2020,
+    "journal": "Science Advances"
+  },
+  "SaagCurrentBiology2017": {
+    "doi": "10.1016/j.cub.2017.06.022",
+    "author": "Lehti Saag",
+    "title": "Extensive Farming in Estonia Started through a Sex-Biased Migration from the Steppe",
+    "year": 2017,
+    "journal": "Current Biology"
+  },
+  "SaagCurrentBiology2019": {
+    "doi": "10.1016/j.cub.2019.04.026",
+    "author": "Lehti Saag",
+    "title": "The Arrival of Siberian Ancestry Connecting the Eastern Baltic to Uralic Speakers further East",
+    "year": 2019,
+    "journal": "Current Biology"
+  },
+  "SanchezQuintoPNAS2019": {
+    "doi": "10.1073/pnas.1818037116",
+    "author": "Federico Sánchez-Quinto",
+    "title": "Megalithic tombs in western and northern Neolithic Europe were linked to a kindred society",
+    "year": 2019,
+    "journal": "Proceedings of the National Academy of Sciences"
+  },
+  "SaupeScheibCurrBio2021": {
+    "doi": "10.1016/j.cub.2021.04.022",
+    "author": "Tina Saupe",
+    "title": "Ancient genomes reveal structural shifts after the arrival of Steppe-related ancestry in the Italian Peninsula",
+    "year": 2021,
+    "journal": "Current Biology"
+  },
+  "ScheibAnnHumBio2019": {
+    "doi": "10.1080/03014460.2019.1623912",
+    "author": "Christiana L. Scheib",
+    "title": "East Anglian early Neolithic monument burial linked to contemporary Megaliths",
+    "year": 2019,
+    "journal": "Annals of Human Biology"
+  },
+  "SchiffelsNatureCommunications2016": {
+    "doi": "10.1038/ncomms10408",
+    "author": "Stephan Schiffels",
+    "title": "Iron Age and Anglo-Saxon genomes from East England reveal British migration history",
+    "year": 2016,
+    "journal": "Nature Communications"
+  },
+  "SchroederPNAS2019": {
+    "doi": "10.1073/pnas.1820210116",
+    "author": "Hannes Schroeder",
+    "title": "Unraveling ancestry, kinship, and violence in a Late Neolithic mass grave",
+    "year": 2019,
+    "journal": "Proceedings of the National Academy of Sciences"
+  },
+  "ScorranoMacciardiSciRep2022": {
+    "doi": "10.1038/s41598-022-10899-1",
+    "author": "Gabriele Scorrano",
+    "title": "Bioarchaeological and palaeogenomic portrait of two Pompeians that died during the eruption of Vesuvius in 79 AD",
+    "year": 2022,
+    "journal": "Scientific Reports"
+  },
+  "SeersholmSikoraNature2024": {
+    "doi": "10.1038/s41586-024-07651-2",
+    "author": "Frederik Valeur Seersholm",
+    "title": "Repeated plague infections across six generations of Neolithic Farmers",
+    "year": 2024,
+    "journal": "Nature"
+  },
+  "SeguinOrlandoCurrBio2021": {
+    "doi": "10.1016/j.cub.2020.12.015",
+    "author": "Andaine Seguin-Orlando",
+    "title": "Heterogeneous Hunter-Gatherer and Steppe-Related Ancestries in Late Neolithic and Bell Beaker Genomes from Present-Day France",
+    "year": 2021,
+    "journal": "Current Biology"
+  },
+  "SikoraNature2019": {
+    "doi": "10.1038/s41586-019-1279-z",
+    "author": "Martin Sikora",
+    "title": "The population history of northeastern Siberia since the Pleistocene",
+    "year": 2019,
+    "journal": "Nature"
+  },
+  "SilvaRichardsSciRep2021": {
+    "doi": "10.1038/s41598-021-95996-3",
+    "author": "Marina Silva",
+    "title": "Biomolecular insights into North African-related ancestry, mobility and diet in eleventh-century Al-Andalus",
+    "year": 2021,
+    "journal": "Scientific Reports"
+  },
+  "SimoesPNAS2024": {
+    "doi": "10.1073/pnas.2310545121",
+    "author": "Luciana G. Simões",
+    "title": "Genomic ancestry and social dynamics of the last hunter-gatherers of Atlantic France",
+    "year": 2024,
+    "journal": "Proceedings of the National Academy of Sciences"
+  },
+  "SkoglundScience2014": {
+    "doi": "10.1126/science.1253448",
+    "author": "Pontus Skoglund",
+    "title": "Genomic Diversity and Admixture Differs for Stone-Age Scandinavian Foragers and Farmers",
+    "year": 2014,
+    "journal": "Science"
+  },
+  "SullivanScienceAdvances2018": {
+    "doi": "10.1126/sciadv.aao1262",
+    "author": "Niall O’Sullivan",
+    "title": "Ancient genome-wide analyses infer kinship structure in an Early Medieval Alemannic graveyard",
+    "year": 2018,
+    "journal": "Science Advances"
+  },
+  "ValdioseraPNAS2018": {
+    "doi": "10.1073/pnas.1717762115",
+    "author": "Cristina Valdiosera",
+    "title": "Four millennia of Iberian biomolecular prehistory illustrate the impact of prehistoric migrations at the far end of Eurasia",
+    "year": 2018,
+    "journal": "Proceedings of the National Academy of Sciences"
+  },
+  "VeeramahPNAS2018": {
+    "doi": "10.1073/pnas.1719880115",
+    "author": "Krishna R. Veeramah",
+    "title": "Population genomic analysis of elongated skulls reveals extensive female-biased immigration in Early Medieval Bavaria",
+    "year": 2018,
+    "journal": "Proceedings of the National Academy of Sciences"
+  },
+  "VillalbaMoucoCurrentBiology2019": {
+    "doi": "10.1016/j.cub.2019.02.006",
+    "author": "Vanessa Villalba-Mouco",
+    "title": "Survival of Late Pleistocene Hunter-Gatherer Ancestry in the Iberian Peninsula",
+    "year": 2019,
+    "journal": "Current Biology"
+  },
+  "VillalbaMoucoSciAdv2021": {
+    "doi": "10.1126/sciadv.abi7038",
+    "author": "Vanessa Villalba-Mouco",
+    "title": "Genomic transformation and social organization during the Copper Age–Bronze Age transition in southern Iberia",
+    "year": 2021,
+    "journal": "Science Advances"
+  },
+  "WaldmanCell2022": {
+    "doi": "10.1016/j.cell.2022.11.002",
+    "author": "Shamam Waldman",
+    "title": "Genome-wide data from medieval German Jews show that the Ashkenazi founder event pre-dated the 14th century",
+    "year": 2022,
+    "journal": "Cell"
+  },
+  "WangKrauseCellGenomics2023": {
+    "doi": "10.1016/j.xgen.2023.100377",
+    "author": "Ke Wang",
+    "title": "High-coverage genome of the Tyrolean Iceman reveals unusually high Anatolian farmer ancestry",
+    "year": 2023,
+    "journal": "Cell Genomics"
+  },
+  "YuvandeLoosdrechtiScience2022": {
+    "doi": "10.1016/j.isci.2022.104244",
+    "author": "He Yu",
+    "title": "Genomic and dietary discontinuities during the Mesolithic and Neolithic in Sicily",
+    "year": 2022,
+    "journal": "iScience"
+  },
+  "ZagorcArchaeologicalAnthropologicalSciences2024": {
+    "doi": "10.1007/s12520-024-02050-0",
+    "author": "Brina Zagorc",
+    "title": "Bioarchaeological Perspectives on Late Antiquity in Dalmatia: Paleogenetic, Dietary, and Population Studies of the Hvar—Radošević burial site",
+    "year": 2024,
+    "journal": "Archaeological and Anthropological Sciences"
+  },
+  "ZallouaScientificReports2018": {
+    "doi": "10.1038/s41598-018-35667-y",
+    "author": "Pierre Zalloua",
+    "title": "Ancient DNA of Phoenician remains indicates discontinuity in the settlement history of Ibiza",
+    "year": 2018,
+    "journal": "Scientific Reports"
+  }
+}

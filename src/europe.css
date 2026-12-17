@@ -1,0 +1,699 @@
+nav {
+  gap: clamp(20px, 2.4vw, 48px);
+}
+.search-wrap {
+  gap: clamp(12px, 1.15vw, 22px);
+}
+button.language {
+  border: 1px solid #d5c9b5;
+  border-radius: 17px;
+  height: 31px;
+  min-width: 43px;
+  padding: 0 10px;
+  color: var(--warm);
+  font: bold 13px/1.2 system-ui;
+  background: var(--ivory);
+}
+button.language:hover {
+  border-color: var(--rust);
+}
+.inner button.language {
+  position: absolute;
+  top: 13px;
+  right: 53px;
+  z-index: 2;
+}
+.matches b {
+  overflow-wrap: anywhere;
+}
+.matches b em {
+  display: block;
+  font: 12px system-ui;
+  color: var(--soft);
+}
+.matches span {
+  max-width: 35%;
+  flex-shrink: 0;
+}
+.location-art {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: var(--rust);
+  background-repeat: no-repeat;
+  background-size: 2160px 1080px;
+}
+.location-art svg {
+  transform: translateY(-45%);
+  filter: drop-shadow(0 3px 4px #38281993);
+}
+.location-art::after {
+  position: absolute;
+  content: '';
+  width: 20px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1.5px solid var(--rust);
+  box-shadow: 0 0 0 4px #9f503029;
+}
+.spot-title h2,
+.tile h2,
+.references {
+  overflow-wrap: anywhere;
+}
+.spot-title h2 button {
+  text-align: left;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+@media (min-width: 761px) and (min-height: 711px) {
+  .spot-body p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+  }
+}
+.spot-actions {
+  gap: 4px;
+}
+.spot-actions .primary {
+  gap: 8px;
+  white-space: nowrap;
+  padding: 0 13px;
+}
+.cycle button {
+  width: 24px;
+}
+.cycle span {
+  font-size: 14px;
+}
+.story .references {
+  border-top: 1px solid var(--line);
+  margin: 18px 0 6px;
+  padding-top: 15px;
+  line-height: 1.55;
+  font-size: 14px;
+}
+.record-key {
+  font: 13px/1.6 monospace;
+  color: var(--soft);
+  margin-top: 5px;
+}
+.story .citation {
+  margin: 12px 0;
+  font-size: 13px;
+  color: var(--soft);
+}
+.story .citation strong,
+.story .citation a,
+.story .citation p {
+  display: block;
+  font-weight: 600;
+  line-height: 1.6;
+  font-size: 14px;
+  margin: 6px 0;
+}
+.story .citation a svg {
+  display: inline;
+  margin-left: 4px;
+  vertical-align: middle;
+}
+.references small {
+  color: var(--soft);
+}
+.references .citation > small {
+  color: #287168;
+}
+.references blockquote {
+  margin: 14px 0;
+  background: #f3ecdd;
+  border-left: 3px solid #b69e6c;
+  padding: 12px 16px;
+  font:
+    italic 16px/1.55 Georgia,
+    serif;
+}
+.references blockquote small {
+  display: block;
+  margin-bottom: 6px;
+  font: 12px system-ui;
+}
+.map-page .back-results {
+  position: absolute;
+  top: var(--gap);
+  left: calc(var(--edge) + var(--card) + 12px);
+  height: 44px;
+  font-size: 14px;
+  padding: 0 14px;
+  z-index: 4;
+  color: var(--rust);
+}
+html:lang(en) .brand span {
+  font:
+    700 clamp(19px, 1.7vw, 27px)/1.3 Georgia,
+    serif;
+  letter-spacing: -0.03em;
+}
+html:lang(en) .brand small {
+  font: 700 11px/1.25 var(--serif);
+  letter-spacing: 0.42em;
+}
+html:lang(en) .spot-title h2,
+html:lang(en) .tile h2 {
+  font-family: Georgia, serif;
+  letter-spacing: 0;
+}
+html:lang(en) .spot-title h2 {
+  font-size: 23px;
+}
+html:lang(en) .spot-body p {
+  line-height: 1.55;
+}
+html:lang(en) .filter {
+  padding: 0 10px;
+  gap: 4px;
+  font-size: 13px;
+}
+html:lang(en) .filter-list button {
+  font-size: 13px;
+}
+html:lang(en) .filter svg:last-child {
+  margin: 0;
+}
+html:lang(en) .meta span {
+  line-height: 1.25;
+}
+html:lang(en) .story .english {
+  font: 700 15px var(--serif);
+}
+.europe {
+  padding: 28px max(5%, (100vw - 1300px)/2) 60px;
+  scrollbar-gutter: stable;
+  scroll-behavior: auto;
+}
+.research-banner {
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  background: var(--ivory);
+  isolation: isolate;
+  border-radius: 15px;
+  border: 1px solid #d8cbb7;
+}
+.research-banner::before,
+.research-banner::after {
+  position: absolute;
+  content: '';
+  inset: 0;
+  z-index: -1;
+}
+.research-banner::before {
+  background-position: calc(100% + 790px) 25%;
+  background-size: 2350px auto;
+}
+.research-banner::after {
+  background: linear-gradient(90deg, #fffcf2 0%, #fffcf2 32%, #fffcf2ed 42%, #fffcf200 71%);
+}
+.research-banner > div {
+  padding: 25px 3%;
+  width: 62%;
+}
+.overline {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.19em;
+  color: var(--rust);
+  font-weight: 600;
+}
+.research-banner h1 {
+  font-size: clamp(28px, 2.7vw, 44px);
+  line-height: 1.3;
+  margin: 8px 0;
+}
+.research-banner p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #544c41;
+}
+.stats,
+.stats span,
+.research-top,
+.switches,
+.actions,
+.query-bar,
+.query-bar label,
+.result-info,
+.entry-cite small,
+.pagination,
+.record-list article {
+  display: flex;
+  align-items: center;
+}
+.stats {
+  gap: 24px;
+  margin-top: 18px;
+}
+.stats span {
+  gap: 7px;
+  font-size: 13px;
+  color: var(--soft);
+}
+.stats b {
+  font: 700 23px/1 Georgia;
+  color: var(--warm);
+}
+.research-top,
+.result-info {
+  justify-content: space-between;
+}
+.research-top {
+  margin-top: 20px;
+  gap: 14px;
+  padding: 8px 0 16px;
+  flex-wrap: wrap;
+  scroll-margin-top: 15px;
+}
+.switches {
+  gap: 6px;
+}
+.switches button,
+.actions .csv {
+  height: 37px;
+  padding: 0 15px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 21px;
+}
+.switches button[aria-pressed='true'] {
+  background: #275955;
+  color: white;
+}
+.actions {
+  gap: 13px;
+}
+.actions .csv {
+  padding: 0 6px;
+}
+.query-bar {
+  gap: 12px;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 0.8fr 1.15fr;
+}
+.query-bar label,
+.query-bar select,
+.pagination select {
+  background: var(--ivory);
+  border: 1px solid #d4cab6;
+  height: 43px;
+  font: 14px system-ui;
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 0 12px;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+}
+.query-bar select,
+.pagination select {
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+.query-bar label:focus-within {
+  border-color: var(--warm);
+}
+.query-bar input {
+  width: 100%;
+  min-width: 0;
+  outline: none;
+}
+.result-info {
+  gap: 14px;
+  font-size: 13px;
+  padding: 19px 2px 13px;
+  color: var(--soft);
+}
+.result-info button {
+  margin-left: auto;
+  color: var(--warm);
+}
+.record-list.paper {
+  box-shadow: 0 2px 8px #49311c07;
+}
+.record-list article {
+  padding: 0 20px;
+  gap: 12px;
+}
+.record-list article + article {
+  border-top: 1px solid #e8dfd1;
+}
+.record-list article:hover {
+  background: #f9f4e762;
+}
+.record-list .entry {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1.1fr) minmax(0, 0.82fr) minmax(0, 2fr) 20px;
+  gap: 20px;
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  padding: 19px 0;
+}
+.archive-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #f3eddf;
+}
+.entry-name b,
+.entry-time,
+.entry-cite strong,
+.entry small {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.entry-name b {
+  display: block;
+  font:
+    700 18px/1.4 Georgia,
+    var(--serif);
+}
+.entry-cite strong,
+.entry-time {
+  display: block;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.entry small {
+  display: block;
+  color: var(--soft);
+  font-size: 12px;
+  margin-top: 4px;
+  line-height: 1.5;
+}
+.entry-cite small svg {
+  display: inline-block;
+  margin-right: 6px;
+  vertical-align: middle;
+  color: var(--rust);
+}
+.entry-arrow {
+  color: #8f816a;
+}
+.pagination {
+  justify-content: center;
+  gap: 18px;
+  margin: 24px 0;
+}
+.pagination select {
+  width: auto;
+  height: 36px;
+}
+.no-records {
+  text-align: center;
+  padding: 80px 0;
+}
+@media (min-width: 761px) and (max-width: 1160px) {
+  nav {
+    gap: 16px;
+  }
+  nav button {
+    font-size: 14px;
+    gap: 6px;
+  }
+  .search {
+    width: 195px;
+  }
+  .search kbd {
+    display: none;
+  }
+  .filter {
+    gap: 6px;
+    padding: 0 10px;
+  }
+  .query-bar {
+    grid-template-columns: 1.2fr 1fr 0.8fr 1fr;
+    gap: 8px;
+  }
+  .research-banner > div {
+    width: 72%;
+  }
+  .record-list .entry {
+    gap: 10px;
+  }
+  .entry-time {
+    font-size: 12px;
+  }
+  .brand {
+    gap: 5px;
+  }
+  .brand span {
+    font-size: 19px;
+  }
+  .brand small {
+    font-size: 8px;
+  }
+}
+@media (min-width: 761px) and (max-width: 987px) {
+  nav svg.lucide {
+    display: none;
+  }
+  .search:not(.open) {
+    width: 34px;
+    background: transparent;
+    padding: 0;
+    border: none;
+    justify-content: center;
+  }
+  .search:not(.open) input {
+    position: absolute;
+    width: 0;
+  }
+  .search.open {
+    position: absolute;
+    top: 13px;
+    right: 110px;
+    width: 275px;
+    z-index: 3;
+  }
+  .switches button {
+    padding: 0 10px;
+  }
+  .map-page .filters > div {
+    width: auto;
+  }
+}
+@media (max-width: 760px) {
+  .europe {
+    padding: 14px 14px 35px;
+    scrollbar-gutter: auto;
+  }
+  .research-banner > div {
+    padding: 16px;
+    width: 100%;
+  }
+  .research-banner::before {
+    background-position: 52% 25%;
+    background-size: 1500px auto;
+    opacity: 0.38;
+  }
+  .research-banner h1 {
+    font-size: 25px;
+  }
+  .research-banner p {
+    font-size: 12px;
+  }
+  .overline {
+    font-size: 10px;
+  }
+  .stats {
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .stats span {
+    font-size: 11px;
+    gap: 4px;
+  }
+  .stats b {
+    font-size: 18px;
+  }
+  .research-top {
+    margin-top: 6px;
+    gap: 10px;
+    padding-bottom: 12px;
+  }
+  .switches,
+  .actions {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0;
+  }
+  .switches button {
+    font-size: 12px;
+    padding: 0 9px;
+    height: 32px;
+  }
+  .actions .csv,
+  .actions .primary {
+    font-size: 13px;
+    height: 34px;
+    gap: 7px;
+  }
+  .query-bar {
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+  .query-bar label,
+  .query-bar select {
+    font-size: 12px;
+    padding: 0 7px;
+    height: 37px;
+  }
+  .record-list article {
+    padding: 0 10px;
+    gap: 6px;
+  }
+  .record-list .entry {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.96fr);
+    gap: 10px;
+    padding: 14px 0;
+  }
+  .entry-name b {
+    font-size: 16px;
+  }
+  .entry-time {
+    text-align: right;
+    font-size: 12px;
+  }
+  .entry small {
+    font-size: 11px;
+  }
+  .entry-cite {
+    grid-column: span 2;
+  }
+  .entry-cite strong {
+    font-size: 12px;
+  }
+  .entry .archive-icon,
+  .entry .entry-arrow {
+    display: none;
+  }
+  .search-wrap {
+    gap: 13px;
+  }
+  .map-page .back-results {
+    height: 29px;
+    font-size: 12px;
+    padding: 0 11px;
+    top: 55px;
+    left: var(--edge);
+  }
+  button.language {
+    height: 27px;
+    font-size: 12px;
+    padding: 0 7px;
+    min-width: 34px;
+  }
+  html:lang(en) .brand span {
+    font-size: 18px;
+  }
+  html:lang(en) .brand small {
+    font-size: 10px;
+  }
+  .spot-body .spot-title h2,
+  .spot-body .meta span:not(.coords) {
+    display: block;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+  .spot-body .meta span svg {
+    display: inline-block;
+    margin-right: 4px;
+    vertical-align: middle;
+  }
+  .spot-body .spot-title h2 button {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+  }
+  .spot-body .spot-title {
+    padding-right: 17px;
+  }
+  html:lang(en) .spot-body .spot-title h2 {
+    font-size: 17px;
+  }
+  .cycle span {
+    font-size: 11px;
+  }
+  .cycle button {
+    width: 21px;
+  }
+  .spot-actions .primary {
+    font-size: 11px;
+    gap: 3px;
+    padding: 0 7px;
+  }
+  .story-actions {
+    gap: 8px;
+  }
+  .story-actions a {
+    font-size: 12px;
+  }
+}
+@media (max-width: 419px) {
+  .switches button {
+    font-size: 11px;
+    padding: 0 7px;
+  }
+  .stats {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .query-bar select {
+    font-size: 12px;
+  }
+  .spot-actions .primary {
+    padding: 0 6px;
+  }
+  .cycle {
+    gap: 1px;
+  }
+  .search-wrap {
+    gap: 8px;
+  }
+  .story-actions {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 359px) {
+  .switches {
+    flex-wrap: wrap;
+    column-gap: 4px;
+  }
+  html:lang(en) .brand span {
+    font-size: 16px;
+  }
+  .research-banner h1 {
+    font-size: 22px;
+  }
+  .spot-actions .primary svg {
+    display: none;
+  }
+  .spot-actions .primary {
+    font-size: 11px;
+  }
+  .cycle button {
+    width: 17px;
+  }
+}
